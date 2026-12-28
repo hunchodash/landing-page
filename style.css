@@ -1,2 +1,22 @@
 /* Font roboto importatato*/
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: Roboto, serif;
+}
+
+.header {
+    background: #1F2937;
+    display: flex;
+}
+
+.logo {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+ul {
+    list-style-type: none;
+    color: #F9FAF8;
+}
